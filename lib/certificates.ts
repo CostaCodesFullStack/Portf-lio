@@ -28,4 +28,11 @@ export const certificates: Certificate[] = [
     year: 2026,
     image: '/images/certificados/Git e Github.png',
   },
+  {
+    id: 'cloud',
+    title: 'Cloud Fundamentals, Administration and Solution Architect',
+    issuer: 'FIAP',
+    year: 2026,
+    image: '/images/certificados/cloud.png',
+  },
 ];

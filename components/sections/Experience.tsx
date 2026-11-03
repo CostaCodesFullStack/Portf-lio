@@ -111,6 +111,14 @@ const Experience = () => {
       icon: FaCertificate,
       certificateId: 'git-e-github',
     },
+    {
+      title: t.experience.certificationsList.cloudFundamentals,
+      issuer: 'FIAP',
+      year: '2026',
+      description: t.experience.certificationDetails.cloudFundamentals,
+      icon: FaCertificate,
+      certificateId: 'cloud',
+    },
   ];
 
   return (
@@ -295,7 +303,7 @@ const Experience = () => {
                   }
                   role={certificate ? 'button' : undefined}
                   tabIndex={certificate ? 0 : undefined}
-                  className={`card text-center hover:scale-105 transition-transform duration-300 bg-gradient-to-br from-yellow-50 to-yellow-100 dark:from-yellow-900/20 dark:to-yellow-800/20 border-yellow-400/30 ${
+                  className={`card h-full flex flex-col text-center hover:scale-105 transition-transform duration-300 bg-gradient-to-br from-yellow-50 to-yellow-100 dark:from-yellow-900/20 dark:to-yellow-800/20 border-yellow-400/30 ${
                     certificate ? 'cursor-pointer' : ''
                   }`}
                 >
@@ -318,19 +326,24 @@ const Experience = () => {
                     {cert.description}
                   </p>
 
-                  <div className="flex justify-center mt-4">
-                    {cert.year === t.experience.inProgress ? (
-                      <HiClock className="w-5 h-5 text-yellow-500" />
-                    ) : (
-                      <HiCheckCircle className="w-5 h-5 text-emerald-500" />
+                  <div className="mt-auto pt-4">
+                    <div className="flex justify-center">
+                      {cert.year === t.experience.inProgress ? (
+                        <HiClock className="w-5 h-5 text-yellow-500" />
+                      ) : (
+                        <HiCheckCircle className="w-5 h-5 text-emerald-500" />
+                      )}
+                    </div>
+
+                    {certificate && (
+                      <p className="mt-3 inline-flex items-center rounded-full border border-yellow-500/40 bg-yellow-500/10 px-4 py-2 text-xs font-semibold text-yellow-700 transition-colors hover:bg-yellow-500/20 dark:text-yellow-400">
+                        Ver certificado{' '}
+                        <span className="ml-1" aria-hidden="true">
+                          →
+                        </span>
+                      </p>
                     )}
                   </div>
-
-                  {certificate && (
-                    <p className="mt-3 text-xs font-medium text-yellow-700 dark:text-yellow-400">
-                      Ver certificado →
-                    </p>
-                  )}
                 </motion.div>
               );
             })}

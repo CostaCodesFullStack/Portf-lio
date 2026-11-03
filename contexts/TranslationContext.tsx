@@ -132,6 +132,7 @@ interface Translation {
       java: string;
       softwareEngeneer: string;
       gitGithub: string;
+      cloudFundamentals: string;
     };
     achievementsList: {
       portfolio: string;
@@ -186,6 +187,7 @@ interface Translation {
       java: string;
       softwareEngeneer: string;
       gitGithub: string;
+      cloudFundamentals: string;
     };
     achievementDetails: {
       portfolio: string;
@@ -537,6 +539,7 @@ const translations: Record<Language, Translation> = {
         java: 'Java',
         softwareEngeneer: 'Engenharia de Software',
         gitGithub: 'Git e GitHub',
+        cloudFundamentals: 'Cloud Fundamentals, Administration and Solution Architect'
       },
       achievementsList: {
         portfolio: 'Portfólio Profissional',
@@ -638,6 +641,8 @@ const translations: Record<Language, Translation> = {
           'Fundamentos de Engenharia de Software, metodologias de desenvolvimento, gestão de projetos, HTML e CSS.',
         gitGithub:
           'Fundamentos de controle de versão com Git e fluxos de colaboração com GitHub.',
+        cloudFundamentals:
+          'Nano Course da FIAP com 80 horas de formação em Cloud Fundamentals, Administration and Solution Architect, abordando fundamentos de computação em nuvem, administração de ambientes cloud e arquitetura de soluções.',
       },
       achievementDetails: {
         portfolio: 'Desenvolvimento de portfólio completo com React e Next.js',
@@ -1007,6 +1012,8 @@ const translations: Record<Language, Translation> = {
         java: 'Java',
         softwareEngeneer: 'Software Engineering',
         gitGithub: 'Git and GitHub',
+        cloudFundamentals:
+          'Cloud Fundamentals, Administration and Solution Architect',
       },
       achievementsList: {
         portfolio: 'Professional Portfolio',
@@ -1108,6 +1115,8 @@ const translations: Record<Language, Translation> = {
           'Software Engineering fundamentals, development methodologies, project management, HTML and CSS.',
         gitGithub:
           'Version control fundamentals using Git and collaboration workflows with GitHub.',
+        cloudFundamentals:
+          'FIAP Nano Course with 80 hours of training in Cloud Fundamentals, Administration and Solution Architect, covering cloud computing fundamentals, cloud environment administration and solution architecture.',
       },
       achievementDetails: {
         portfolio: 'Complete portfolio development with React and Next.js',
